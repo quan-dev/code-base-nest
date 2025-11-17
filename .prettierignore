@@ -1,0 +1,14 @@
+.git/
+.husky/
+.idea/
+.claude/
+.serena/
+
+claudedocs/
+dist/
+node_modules/
+logs/
+backups/
+volumes/
+
+pnpm-lock.yaml
